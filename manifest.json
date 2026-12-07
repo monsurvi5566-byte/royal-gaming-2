@@ -1,0 +1,12 @@
+{
+  "background_color": "#ffffff",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "ROYAL GAMING 2",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "ROYAL GAMING",
+  "start_url": "/",
+  "theme_color": "#090b18",
+  "description": "Play exciting games on ROYAL GAMING 2."
+}
